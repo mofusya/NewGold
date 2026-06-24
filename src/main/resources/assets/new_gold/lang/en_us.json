@@ -1,0 +1,27 @@
+{
+  "tab.new_gold.main": "New Gold",
+
+  "item.new_gold.gold_tier0": "Gold [x1]",
+  "item.new_gold.gold_tier1": "Gold [x10]",
+  "item.new_gold.gold_tier2": "Gold [x100]",
+  "item.new_gold.gold_tier3": "Gold [x1,000]",
+  "item.new_gold.gold_tier4": "Gold [x10,000]",
+  "item.new_gold.gold_tier5": "Gold [x100,000]",
+  "item.new_gold.gold_tier6": "Gold [x1,000,000]",
+  "item.new_gold.gold_tier7": "Gold [x10,000,000]",
+  "item.new_gold.gold_tier8": "Gold [x100,000,000]",
+  "item.new_gold.gold_tier9": "Gold [x1,000,000,000]",
+  "item.new_gold.gold_tier10": "Gold [x10,000,000,000]",
+  "item.new_gold.gold_tier11": "Gold [x100,000,000,000]",
+  "item.new_gold.gold_tier12": "Gold [x1,000,000,000,000]",
+  "item.new_gold.gold_tier13": "Gold [x10,000,000,000,000]",
+  "item.new_gold.gold_tier14": "Gold [x100,000,000,000,000]",
+  "item.new_gold.gold_tier15": "Gold [x1,000,000,000,000,000]",
+
+  "cmd.new_gold.err.item": "Job failed do to invalid Item.",
+  "cmd.new_gold.err.currency": "Job failed do to insufficient Currency amount.",
+  "cmd.new_gold.err.inventory": "Job failed do to insufficient Inventory space.",
+
+  "cmd.new_gold.success.withdraw": "Successfully withdrew %s Golds.",
+  "cmd.new_gold.success.deposit": "Successfully deposited %s Golds."
+}
